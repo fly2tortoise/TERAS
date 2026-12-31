@@ -1,3 +1,6 @@
+
+## The TERAS code is currently being optimized for CUDA, and the update will be completed before November 7.
+
 # Training-Free Multi-Objective Evolutionary Architecture Search for Adversarially Robust Networks
 
 ## Abstract
